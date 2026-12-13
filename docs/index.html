@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App Timer — Bunny63857</title>
+<meta name="description" content="休憩時間を除いて、アプリごとの利用時間を管理できるAndroidアプリ。App Timerの使い方とプライバシーポリシー。">
+<link rel="icon" href="bunny.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+<body>
+<header class="wrap">
+<a class="brand" href="./index.html"><img src="bunny.svg" alt="" width="36" height="36">Bunny63857</a>
+<nav><a href="#demo" data-en="Try it">使い方</a><a href="#faq" data-en="FAQ">よくある質問</a><a class="git" href="https://github.com/Bunny63857">GitHub ↗</a><button id="lang" hidden>EN</button></nav>
+</header>
+<main>
+<section class="wrap hero">
+<div class="intro">
+<div class="product"><img src="app-timer/icon.png" width="54" height="54" alt="">App Timer</div>
+<h1 data-en="Give your timer|a break, too.">休み時間は、<br>タイマーも休み。</h1>
+<p data-en="Take a lunch break without using up your daily screen time. Pick the apps, set a limit and choose your free hours for each day.">お昼休みは、好きなだけ。それ以外の時間は、SNSを1日30分まで。アプリごとに、曜日と時間帯を選べます。</p>
+<div class="cta"><a href="#demo" class="primary"><span data-en="Try the demo">デモを試す</span> ↓</a><span class="note" data-en="Android · In development">Android 版 · 公開準備中</span></div>
+</div>
+<div class="scene">
+<img class="art" src="meadow.svg" alt="" width="640" height="480">
+<div class="sample"><div class="mini"><span data-en="Lunch break">お昼休み</span><strong>12:00 – 13:00</strong></div><div class="free"><b>∞</b><span data-en="Unlimited">無制限</span></div></div>
+</div>
+</section>
+<section id="demo"><div class="wrap demo">
+<div><div class="mark">01 &nbsp;/&nbsp; DEMO</div><h2 data-en="What counts toward|your 30 minutes?">30分の持ち時間、<br>どう減る？</h2>
+<p data-en="You used 20 minutes this morning. Change the length of your lunch session and see how much time is left for the afternoon.">午前中に20分使ったとします。お昼休みの利用時間を変えて、午後の残り時間を見てみましょう。</p>
+</div>
+<div class="calculator">
+<div class="line"><label for="mins" data-en="Lunch break usage">お昼休みの利用時間</label><output id="time" for="mins">40 min</output></div>
+<input type="range" min="0" max="60" step="5" value="40" id="mins">
+<div class="scale"><span>0 min</span><span>60 min</span></div>
+<label class="switch"><input type="checkbox" checked id="exclude"><span data-en="Exclude 12:00 – 13:00">12:00 – 13:00 を無制限にする</span></label>
+<div class="result" aria-live="polite"><div><span data-en="Total usage">実際の利用</span><b id="total">60 min</b></div><div><span data-en="Counted">カウント</span><b id="charged">20 min</b></div><div><span data-en="Time left">午後の残り</span><b id="left">10 min</b></div></div>
+<small id="reason" data-en="Lunch use is excluded.">お昼休みの利用はカウントされません。</small>
+</div>
+</div></section>
+<section id="faq" class="wrap faq"><div><div class="mark">02 &nbsp;/&nbsp; FAQ</div><h2 data-en="Questions">よくある質問</h2></div>
+<div>
+<details><summary data-en="What happens at the limit?">持ち時間を使い切ったら？</summary><p data-en="With blocking enabled, a limit screen appears until midnight, including any later breaks. Without blocking, you can receive a notification instead.">ブロックがオンなら、その後の無制限時間帯を含めて、翌日0時まで制限画面が表示されます。オフなら、通知を許可して上限を知らせることもできます。</p></details>
+<details><summary data-en="Does earlier activity count?">設定する前の利用時間も含まれますか？</summary><p data-en="Yes. App Timer uses available Android history since midnight, excluding your scheduled breaks.">はい。Androidから取得できる今日0時以降の履歴を使い、無制限時間帯を除いて計算します。</p></details>
+<details><summary data-en="Why can I still open a limited app?">制限中のアプリが開けるときは？</summary><p data-en="Check monitoring and allow App Timer to display over other apps. If your phone pauses monitoring, set its battery use to Unrestricted. Some apps prevent overlays.">「利用時間の監視」でブロックを確認し、App Timer に「他のアプリの上に表示」を許可します。監視が中断する場合は電源設定を「制限なし」にしてください。重ねて表示できないアプリもあります。</p></details>
+<details><summary data-en="Where is my data stored?">利用履歴はどこに保存されますか？</summary><p data-en="The app keeps your settings and usage totals on your device. No account, ads or external analytics.">設定と集計は端末内で管理します。アカウント登録は不要で、広告や外部解析もありません。</p><a class="policy" href="app-timer/privacy/index.html" data-en="Read the privacy policy →">プライバシーポリシーを読む →</a></details>
+</div></section>
+</main>
+<footer class="wrap"><span>© 2026 Bunny63857</span><a class="policy" href="app-timer/privacy/index.html" data-en="Privacy policy">プライバシーポリシー</a><a href="https://github.com/Bunny63857">GitHub ↗</a></footer>
+</body>
+</html>

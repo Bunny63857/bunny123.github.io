@@ -1,0 +1,36 @@
+<svg viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#badee6"/><stop offset="1" stop-color="#fff4d8"/></linearGradient>
+<path id="flower" d="M0-3C-6-18 7-19 4-5 16-14 20 0 5 0 22 7 9 15 2 4 4 21-12 13-4 3-21 7-16-8 0-3Z" fill="#fffbee"/>
+<g id="sprig" fill="#0f644b"><path d="M0 0Q-30-8-22-29-6-27 0 0Q-9-53 4-54 16-50 0 0Q12-34 27-28 32-12 0 0"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0H640V480H0Z"/>
+<circle cx="545" cy="105" r="39" fill="#ffbc56"/>
+<path fill="#fffdee" d="M0 98q30-4 40-20c18-40 76-29 80 4q36-10 52 17H0M357 134q10-22 36-16c14-38 64-22 65 2q32-7 42 14zM547 66q10-15 28-14 20-46 63-26l24 42z"/>
+<path d="M0 218Q130 75 350 196Q512 249 640 143V480H0" fill="#72b9a3"/>
+<path d="M0 263Q224 286 401 193Q525 131 640 204V480H0" fill="#369875"/>
+<path d="M0 213C210 140 351 342 640 225V480H0" fill="#b4d878"/>
+<path d="M0 346Q250 247 640 328V480H0" fill="#6eb878"/>
+<path d="M0 382Q200 298 501 346T640 315V480H0" fill="#339265"/>
+<g stroke="#143e32" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+
+<path d="M215 275 105 156Q167 223 250 225T417 131Q425 240 310 298Q237 322 215 275Z" fill="#fa9544"/>
+<path d="M140 190Q239 297 349 239Q438 196 416 131Q315 269 140 190" fill="#ffca7a"/>
+<path d="M333 214C301 206 269 188 266 172Q255 146 274 151L305 171C290 119 320 100 329 162Q354 145 367 171Q383 199 333 214Z" fill="#fffdf3"/>
+<path d="M316 184q4 5 8-1m16-6q5 4 8-2m-16 12 2 1 1-2" fill="none" stroke-width="3"/>
+<path d="M224 217Q202 191 191 202Q181 213 209 227M227 219Q236 179 255 195L281 216" fill="#fffdf3"/>
+<path d="M207 221Q244 181 282 193T325 214Q279 243 207 221" fill="#fdf9ec"/>
+<path d="M281 210Q286 232 304 216" fill="#fffdf3"/>
+<path d="M179 205Q277 265 403 149Q328 279 179 205" fill="#f28739"/>
+</g>
+<g fill="#143e32" font-family="Arial,sans-serif" font-weight="bold" transform="translate(-58 -14)"><text x="350" y="137" font-size="17" transform="rotate(-10 350 137)">z</text><text x="364" y="115" font-size="23" transform="rotate(9 364 115)">Z</text><text x="380" y="91" font-size="30" transform="rotate(-8 380 91)">Z</text></g>
+<g fill="#144f40"><path d="M33 360Q121 210 86 94L116 79Q115 168 186 129L192 136Q115 184 85 366ZM473 340Q401 207 412 94L433 93Q431 169 475 119L482 125Q429 186 529 330Z"/></g>
+<path d="M0 0H308Q318 44 242 40Q259 100 180 85Q202 141 111 132Q49 119 54 161Q39 186 0 177Z" fill="#145d47"/>
+<path d="M0 0H298Q240 15 233 24Q183 67 151 51Q110 100 58 64Q43 99 0 107Z" fill="#24825a"/>
+<path d="M319 0H640V10Q592 38 529 25Q553 77 466 68Q457 125 407 119Q356 121 364 66Q290 89 295 48Q260 30 319 0" fill="#175f44"/>
+<path d="M320 0H640Q520 8 489 27T408 39Q375 66 341 51Q310 43 320 0" fill="#2a855b"/>
+<g fill="#ffaf47"><circle cx="41" cy="110" r="9"/><circle cx="148" cy="78" r="11"/><circle cx="210" cy="42" r="8"/><circle cx="438" cy="67" r="10"/><circle cx="353" cy="32" r="8"/></g>
+<use href="#sprig" x="100" y="337"/><use href="#sprig" x="506" y="320"/><use href="#sprig" x="44" y="345"/><use href="#sprig" x="575" y="351"/>
+<use href="#flower" x="132" y="314"/><use href="#flower" x="63" y="328"/><use href="#flower" x="551" y="278"/><use href="#flower" x="595" y="317"/>
+<g fill="#ffbd4e"><circle cx="132" cy="314" r="5"/><circle cx="63" cy="328" r="5"/><circle cx="551" cy="278" r="5"/><circle cx="595" cy="317" r="5"/></g>
+</svg>
